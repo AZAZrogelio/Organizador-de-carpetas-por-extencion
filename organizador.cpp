@@ -170,7 +170,7 @@ public:
 
 };
 int main() {
-    organizador org("/home/donrogelio/Desktop");
+    organizador org("INTRODUCE LA RUTA A ORDENAR");
 
     cout << "Analizando archivos...\n";
     org.analizar(true);   // true = recursivo
